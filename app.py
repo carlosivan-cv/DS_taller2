@@ -7,8 +7,7 @@ import numpy as np
 import pandas as pd
 import datetime as dt
 
-# cambio para prueba de rama
-# cambio de prueba para repo publico
+# cambio 4 punto
 
 app = dash.Dash(
     __name__,
